@@ -1,0 +1,120 @@
+html,
+body {
+  background-image: linear-gradient(rgb(0, 172, 0), rgb(0, 0, 0));
+  height: 140%;
+  margin: 0%;
+  padding: 0%;
+  display: block;
+  background-repeat: no-repeat;
+}
+
+#barrier {
+  position: absolute;
+  background-color: transparent;
+  color: white;
+  top: 1px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 10%;
+  flex-wrap: wrap;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#void {
+  position: absolute;
+  justify-content: center;
+  filter: drop-shadow(50px 5px 30px rgba(0, 0, 0));
+  margin-top: 100px;
+  display: flex;
+  left: 50%;
+}
+
+#void img {
+  position: absolute;
+  width: 400px;
+  height: auto;
+}
+
+#box {
+  background-color: rgb(61, 139, 41);
+  position: absolute;
+  display: flex;
+  width: 35%;
+  height: 550px;
+  left: 1150px;
+  margin-top: 1090px;
+  border-radius: 90px;
+  justify-content: center;
+  box-shadow: 20px 10px 30px 5px;
+}
+
+#item1 {
+  font-size: 35px;
+  margin-top: 70px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#Gmail {
+  position: absolute;
+  display: flex;
+  top: 190px;
+  width: 350px;
+  height: 50px;
+  border-radius: 20px;
+  font-size: large;
+}
+
+#password {
+  position: absolute;
+  display: flex;
+  top: 270px;
+  width: 350px;
+  height: 50px;
+  border-radius: 20px;
+  font-size: large;
+}
+
+#button {
+  background-color: rgb(0, 213, 121);
+  position: absolute;
+  display: flex;
+  top: 400px;
+  width: 150px;
+  height: 50px;
+  border-radius: 20px;
+  font-size: large;
+}
+
+#produtoVoid1 {
+  position: absolute;
+  display: flex;
+  width: 500px;
+  height: auto;
+  margin-top: 1000px;
+  left: 70px;
+  border-radius: 20px;
+  box-shadow: 20px 10px 30px 5px;
+}
+
+#produtoVoid2 {
+  position: absolute;
+  display: flex;
+  width: 500px;
+  height: auto;
+  margin-top: 1196px;
+  left: 680px;
+  border-radius: 20px;
+  box-shadow: 20px 10px 30px 5px;
+}
+
+#produtoVoid3 {
+  position: absolute;
+  display: flex;
+  width: 340px;
+  height: auto;
+  margin-top: 1330px;
+  left: 200px;
+  border-radius: 20px;
+  box-shadow: 20px 10px 30px 5px;
+}
